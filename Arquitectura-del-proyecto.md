@@ -1,5 +1,3 @@
-# 🏗️ Arquitectura y Estructura del Código
-
 El proyecto ha sido estructurado de forma modular para garantizar la escalabilidad y un fácil mantenimiento. A continuación, se detalla la organización principal dentro del directorio `src/app/`:
 
 ## 📂 Estructura de Directorios
