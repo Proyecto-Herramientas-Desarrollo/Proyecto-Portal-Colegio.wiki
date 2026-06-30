@@ -11,4 +11,4 @@ Antes de comenzar, asegúrate de tener instalado en tu sistema:
 ### 1. Clonar el repositorio
 Descarga el código fuente a tu máquina local:
 ```bash
-git clone <URL_DEL_REPOSITORIO>
+git clone https://github.com/Proyecto-Herramientas-Desarrollo/Proyecto-Portal-Colegio
