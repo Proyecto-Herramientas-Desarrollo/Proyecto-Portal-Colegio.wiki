@@ -13,5 +13,3 @@ El proyecto ha sido estructurado de forma modular para garantizar la escalabilid
 * 🧩 **`/shared`**: Recursos compartidos en toda la aplicación (componentes UI, notificaciones, perfil)[cite: 2].
   * `/data/db.ts`: Archivo heredado utilizado inicialmente para simular datos[cite: 2].
   * `/services/supabase.service.ts`: Archivo fundamental que gestiona la conexión real con nuestra base de datos en la nube.
-
-!**Imagen de la estructura de la BD**
