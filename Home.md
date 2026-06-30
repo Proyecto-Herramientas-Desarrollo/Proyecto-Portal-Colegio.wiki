@@ -1,5 +1,9 @@
 # 🏫 Bienvenidos al Proyecto Portal Colegio
 
+<img width="1883" height="910" alt="Dashboard" src="https://github.com/user-attachments/assets/432b0984-7d73-46c6-956d-44fc5c58f841" />
+<img width="1883" height="910" alt="Dashboard" src="https://github.com/user-attachments/assets/432b0984-7d73-46c6-956d-44fc5c58f841" />
+
+
 Bienvenidos a la documentación oficial del **Proyecto Portal Colegio**, una aplicación web desarrollada para optimizar la gestión académica e institucional. 
 
 ## 📖 Descripción del Proyecto
