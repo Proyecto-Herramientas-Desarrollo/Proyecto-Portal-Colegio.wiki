@@ -1,6 +1,6 @@
 # 🏫 Bienvenidos al Proyecto Portal Colegio
 
-**IMAGEN DE LOGIN**
+<img width="1884" height="910" alt="image" src="https://github.com/user-attachments/assets/45caf470-884f-4ecc-a6fc-3e091049821c" />
 
 Bienvenidos a la documentación oficial del **Proyecto Portal Colegio**, una aplicación web desarrollada para optimizar la gestión académica e institucional. 
 
